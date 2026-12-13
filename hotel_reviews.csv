@@ -1,0 +1,101 @@
+review_id,hotel_branch,stay_month,rating,review_text
+REV001,Chennai Central,January,5,"The room was clean, the staff were friendly, and breakfast was excellent."
+REV002,Hyderabad Plaza,April,1,The bathroom was dirty and the bedsheets were not changed.
+REV003,Bengaluru City,March,2,The receptionist was rude and check-in took too long.
+REV004,Chennai Central,November,1,The air conditioner was broken and the room was very hot.
+REV005,Chennai Central,October,2,My food arrived cold and the breakfast options were limited.
+REV006,Mumbai Grand,January,1,I was charged twice for the same room booking.
+REV007,Chennai Central,February,3,"The room was comfortable, but the bathroom cleaning was poor."
+REV008,Bengaluru City,April,2,The Wi-Fi was not working and the television had no signal.
+REV009,Chennai Central,September,4,"The staff were helpful, but room service took a long time."
+REV010,Bengaluru City,December,5,"Excellent service, clean rooms, and delicious food."
+REV011,Mumbai Grand,April,1,"The shower was leaking, the lights were broken, and the air conditioner did not work. The receptionist was rude and my bill included an extra charge."
+REV012,Mumbai Grand,October,4,The hotel was peaceful and the front desk staff were welcoming.
+REV013,Hyderabad Plaza,January,2,The room smelled bad and the floor was not cleaned.
+REV014,Bengaluru City,December,3,"The restaurant service was slow, but the food tasted good."
+REV015,Mumbai Grand,June,1,The payment was taken from my card twice and the final bill was incorrect.
+REV016,Hyderabad Plaza,March,4,"The room was clean, but the television remote was broken."
+REV017,Bengaluru City,June,2,Check-in was delayed and the receptionist could not find my reservation.
+REV018,Chennai Central,February,5,Everything was perfect. The staff were polite and the room was spotless.
+REV019,Mumbai Grand,February,1,There was no hot water in the bathroom.
+REV020,Hyderabad Plaza,June,3,"The breakfast was good, but the tables in the dining area were dirty."
+REV021,Hyderabad Plaza,January,5,"The room was clean, the staff were friendly, and breakfast was excellent."
+REV022,Mumbai Grand,September,1,The bathroom was dirty and the bedsheets were not changed.
+REV023,Chennai Central,July,2,The receptionist was rude and check-in took too long.
+REV024,Chennai Central,September,1,The air conditioner was broken and the room was very hot.
+REV025,Hyderabad Plaza,November,2,My food arrived cold and the breakfast options were limited.
+REV026,Hyderabad Plaza,October,1,I was charged twice for the same room booking.
+REV027,Bengaluru City,December,3,"The room was comfortable, but the bathroom cleaning was poor."
+REV028,Chennai Central,January,2,The Wi-Fi was not working and the television had no signal.
+REV029,Bengaluru City,May,4,"The staff were helpful, but room service took a long time."
+REV030,Chennai Central,April,5,"Excellent service, clean rooms, and delicious food."
+REV031,Chennai Central,July,1,"The shower was leaking, the lights were broken, and the air conditioner did not work. The receptionist was rude and my bill included an extra charge."
+REV032,Hyderabad Plaza,August,4,The hotel was peaceful and the front desk staff were welcoming.
+REV033,Hyderabad Plaza,March,2,The room smelled bad and the floor was not cleaned.
+REV034,Hyderabad Plaza,June,3,"The restaurant service was slow, but the food tasted good."
+REV035,Bengaluru City,November,1,The payment was taken from my card twice and the final bill was incorrect.
+REV036,Hyderabad Plaza,December,4,"The room was clean, but the television remote was broken."
+REV037,Chennai Central,October,2,Check-in was delayed and the receptionist could not find my reservation.
+REV038,Bengaluru City,September,5,Everything was perfect. The staff were polite and the room was spotless.
+REV039,Bengaluru City,March,1,There was no hot water in the bathroom.
+REV040,Mumbai Grand,July,3,"The breakfast was good, but the tables in the dining area were dirty."
+REV041,Hyderabad Plaza,November,5,"The room was clean, the staff were friendly, and breakfast was excellent."
+REV042,Bengaluru City,November,1,The bathroom was dirty and the bedsheets were not changed.
+REV043,Hyderabad Plaza,January,2,The receptionist was rude and check-in took too long.
+REV044,Bengaluru City,January,1,The air conditioner was broken and the room was very hot.
+REV045,Hyderabad Plaza,July,2,My food arrived cold and the breakfast options were limited.
+REV046,Hyderabad Plaza,February,1,I was charged twice for the same room booking.
+REV047,Bengaluru City,October,3,"The room was comfortable, but the bathroom cleaning was poor."
+REV048,Hyderabad Plaza,April,2,The Wi-Fi was not working and the television had no signal.
+REV049,Mumbai Grand,July,4,"The staff were helpful, but room service took a long time."
+REV050,Mumbai Grand,March,5,"Excellent service, clean rooms, and delicious food."
+REV051,Hyderabad Plaza,March,1,"The shower was leaking, the lights were broken, and the air conditioner did not work. The receptionist was rude and my bill included an extra charge."
+REV052,Bengaluru City,December,4,The hotel was peaceful and the front desk staff were welcoming.
+REV053,Hyderabad Plaza,December,2,The room smelled bad and the floor was not cleaned.
+REV054,Mumbai Grand,October,3,"The restaurant service was slow, but the food tasted good."
+REV055,Mumbai Grand,June,1,The payment was taken from my card twice and the final bill was incorrect.
+REV056,Bengaluru City,March,4,"The room was clean, but the television remote was broken."
+REV057,Mumbai Grand,February,2,Check-in was delayed and the receptionist could not find my reservation.
+REV058,Chennai Central,February,5,Everything was perfect. The staff were polite and the room was spotless.
+REV059,Bengaluru City,November,1,There was no hot water in the bathroom.
+REV060,Bengaluru City,November,3,"The breakfast was good, but the tables in the dining area were dirty."
+REV061,Mumbai Grand,October,5,"The room was clean, the staff were friendly, and breakfast was excellent."
+REV062,Chennai Central,July,1,The bathroom was dirty and the bedsheets were not changed.
+REV063,Mumbai Grand,October,2,The receptionist was rude and check-in took too long.
+REV064,Mumbai Grand,September,1,The air conditioner was broken and the room was very hot.
+REV065,Hyderabad Plaza,September,2,My food arrived cold and the breakfast options were limited.
+REV066,Chennai Central,November,1,I was charged twice for the same room booking.
+REV067,Chennai Central,November,3,"The room was comfortable, but the bathroom cleaning was poor."
+REV068,Hyderabad Plaza,November,2,The Wi-Fi was not working and the television had no signal.
+REV069,Hyderabad Plaza,February,4,"The staff were helpful, but room service took a long time."
+REV070,Hyderabad Plaza,July,5,"Excellent service, clean rooms, and delicious food."
+REV071,Bengaluru City,August,1,"The shower was leaking, the lights were broken, and the air conditioner did not work. The receptionist was rude and my bill included an extra charge."
+REV072,Chennai Central,December,4,The hotel was peaceful and the front desk staff were welcoming.
+REV073,Hyderabad Plaza,September,2,The room smelled bad and the floor was not cleaned.
+REV074,Bengaluru City,September,3,"The restaurant service was slow, but the food tasted good."
+REV075,Chennai Central,November,1,The payment was taken from my card twice and the final bill was incorrect.
+REV076,Hyderabad Plaza,November,4,"The room was clean, but the television remote was broken."
+REV077,Bengaluru City,March,2,Check-in was delayed and the receptionist could not find my reservation.
+REV078,Hyderabad Plaza,March,5,Everything was perfect. The staff were polite and the room was spotless.
+REV079,Chennai Central,October,1,There was no hot water in the bathroom.
+REV080,Hyderabad Plaza,August,3,"The breakfast was good, but the tables in the dining area were dirty."
+REV081,Chennai Central,February,5,"The room was clean, the staff were friendly, and breakfast was excellent."
+REV082,Hyderabad Plaza,May,1,The bathroom was dirty and the bedsheets were not changed.
+REV083,Bengaluru City,January,2,The receptionist was rude and check-in took too long.
+REV084,Bengaluru City,October,1,The air conditioner was broken and the room was very hot.
+REV085,Chennai Central,February,2,My food arrived cold and the breakfast options were limited.
+REV086,Mumbai Grand,February,1,I was charged twice for the same room booking.
+REV087,Bengaluru City,March,3,"The room was comfortable, but the bathroom cleaning was poor."
+REV088,Mumbai Grand,September,2,The Wi-Fi was not working and the television had no signal.
+REV089,Bengaluru City,May,4,"The staff were helpful, but room service took a long time."
+REV090,Mumbai Grand,April,5,"Excellent service, clean rooms, and delicious food."
+REV091,Bengaluru City,December,1,"The shower was leaking, the lights were broken, and the air conditioner did not work. The receptionist was rude and my bill included an extra charge."
+REV092,Hyderabad Plaza,July,4,The hotel was peaceful and the front desk staff were welcoming.
+REV093,Hyderabad Plaza,August,2,The room smelled bad and the floor was not cleaned.
+REV094,Mumbai Grand,February,3,"The restaurant service was slow, but the food tasted good."
+REV095,Bengaluru City,April,1,The payment was taken from my card twice and the final bill was incorrect.
+REV096,Chennai Central,June,4,"The room was clean, but the television remote was broken."
+REV097,Chennai Central,October,2,Check-in was delayed and the receptionist could not find my reservation.
+REV098,Bengaluru City,October,5,Everything was perfect. The staff were polite and the room was spotless.
+REV099,Bengaluru City,January,1,There was no hot water in the bathroom.
+REV100,Chennai Central,December,3,"The breakfast was good, but the tables in the dining area were dirty."
